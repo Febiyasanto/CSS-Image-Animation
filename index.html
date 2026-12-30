@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion Studio | CSS Image Animation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#" class="logo">MOTION<span>STUDIO.</span></a>
+        <nav>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+        <span class="status">● CSS ANIMATION LAB</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">CREATIVE EXPERIMENTS / 001</p>
+            <h1>IMAGES IN<br><span>MOTION.</span></h1>
+            <p class="intro">A collection of interactive visual experiences powered by pure CSS and JavaScript.</p>
+            <a href="#gallery" class="explore">EXPLORE THE GALLERY ↓</a>
+            <div class="hero-orb"></div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE COLLECTION</p>
+                    <h2>Explore the effects<span>.</span></h2>
+                </div>
+                <p>HOVER OVER THE IMAGES TO INTERACT</p>
+            </div>
+
+            <div class="gallery">
+                <article class="card card-zoom">
+                    <div class="image-wrap">
+                        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Mountain lake landscape">
+                        <span class="number">01</span>
+                        <span class="effect-label">ZOOM IN</span>
+                    </div>
+                    <div class="card-info"><h3>Beyond the Peaks</h3><p>Scale transformation</p></div>
+                </article>
+
+                <article class="card card-rotate">
+                    <div class="image-wrap">
+                        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900" alt="Ocean waves">
+                        <span class="number">02</span>
+                        <span class="effect-label">ROTATE</span>
+                    </div>
+                    <div class="card-info"><h3>Ocean Dreams</h3><p>Rotation effect</p></div>
+                </article>
+
+                <article class="card card-grayscale">
+                    <div class="image-wrap">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Nature landscape">
+                        <span class="number">03</span>
+                        <span class="effect-label">COLOR REVEAL</span>
+                    </div>
+                    <div class="card-info"><h3>Into the Wild</h3><p>Grayscale transition</p></div>
+                </article>
+
+                <article class="card card-slide">
+                    <div class="image-wrap">
+                        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="Night sky">
+                        <span class="number">04</span>
+                        <span class="effect-label">FLOAT</span>
+                    </div>
+                    <div class="card-info"><h3>Night Lights</h3><p>Floating motion</p></div>
+                </article>
+
+                <article class="card card-bright">
+                    <div class="image-wrap">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Forest sunlight">
+                        <span class="number">05</span>
+                        <span class="effect-label">GLOW</span>
+                    </div>
+                    <div class="card-info"><h3>Forest Glow</h3><p>Brightness and glow</p></div>
+                </article>
+
+                <article class="card card-tilt">
+                    <div class="image-wrap">
+                        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900" alt="Forest canopy">
+                        <span class="number">06</span>
+                        <span class="effect-label">3D TILT</span>
+                    </div>
+                    <div class="card-info"><h3>Green Escape</h3><p>3D perspective effect</p></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="eyebrow">BEHIND THE MOTION</p>
+            <h2>Small details.<br><span>Big impact.</span></h2>
+            <p>Built with HTML, CSS transitions, transforms, keyframes and JavaScript interactions. No animation library required.</p>
+        </section>
+    </main>
+
+    <footer><span>© 2026 MOTION STUDIO</span><span>DESIGNED TO MOVE.</span></footer>
+    <script src="script.js"></script>
+</body>
+</html>
